@@ -1,0 +1,6 @@
+{
+  "name": "Кофейный сомелье",
+  "description": "AI-ассистент онлайн-магазина обжарщика кофе для подбора сорта, помола, подписки и консультаций по хранению и доставке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

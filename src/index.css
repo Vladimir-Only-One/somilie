@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-espresso-bg: #0f0d0c;
+  --color-espresso-panel: #171412;
+  --color-espresso-card: #1e1a17;
+  --color-espresso-hover: #25201c;
+  --color-espresso-line: #2b2521;
+  --color-crema-ivory: #f2ece4;
+  --color-crema-muted: #b4a99b;
+  --color-crema-subtle: #877b6d;
+  --color-brass: #c69764;
+  --color-brass-hover: #d8aa78;
+  --color-brass-ink: #14100d;
+  --color-roast-error: #e28070;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #0f0d0c;
+  color: #f2ece4;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: var(--font-sans);
+}
+
+/* Subtle espresso scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 151, 100, 0.22);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 151, 100, 0.4);
+}
+
+@keyframes espressoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-espresso-in {
+  animation: espressoFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-espresso-in {
+    animation: none;
+  }
+}
